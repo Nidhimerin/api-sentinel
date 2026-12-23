@@ -14,6 +14,14 @@ It monitors API endpoints, checks their availability, records response times, an
 - **Dashboard:** Displays API statistics, availability status, response times and incident history.
 - **Data Storage:** Stores monitoring results and incident records using SQLite.
 
+## Dashboard Preview
+
+### Dashboard Overview
+![API Sentinel Dashboard](screenshots/dashboard-overview.png)
+
+### Response Time Trend
+![Response Time Trend](screenshots/response-time-trend.png)
+
 ## Technologies Used
 
 **Backend**
